@@ -62,3 +62,7 @@ O código-fonte real não está neste repositório. Ele é mantido privado por s
 - Portfolio: https://www.portfolio.felpamusic.com.br
 - GitHub: https://github.com/felpacontato
 - Produto: https://www.helena-video.felpamusic.com.br
+
+## Exemplo de código
+
+[Veja um exemplo independente em `examples/job-view.ts`](./examples/job-view.ts). Ele ilustra um conceito técnico do domínio; não é uma cópia do código de produção. O repositório oficial, as integrações e as configurações privadas não são publicados aqui.
